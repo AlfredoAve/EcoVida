@@ -48,7 +48,7 @@ frontend/
 ├── 404.html                 # Página de error 404
 ├── CSS/
 │   └── style.css            # Hoja de estilos global
-├── js/                      # Scripts funcionales (API, Carrito, Auth, Filtros, Notificaciones)
+├── js/                      # Scripts funcionales (API, Carrito, Auth, Filtros, 
 ├── images/                  # Imágenes y logotipos
 ├── robots.txt               # Directivas para web crawlers
 └── sitemap.xml              # Mapa del sitio para SEO
